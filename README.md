@@ -1,87 +1,17 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg">
-    <img alt="Bozza" src="docs/assets/logo-light.svg" width="290">
-  </picture>
-</p>
+# Mesh To Do
 
-<p align="center">
-  <strong>A starting point for projects built with coding agents.</strong>
-</p>
+A small offline JavaScript task list built to check a three-computer Tutti workflow. Add, complete, reopen, filter and delete tasks or clear completed items. Each browser keeps its own list. The computers share software jobs, not your tasks.
 
-<p align="center">
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
-  <a href=".agents/skills/"><img alt="Agent skills" src="https://img.shields.io/badge/agent-skills-187759"></a>
-  <a href="AGENTS.md"><img alt="Shared instructions" src="https://img.shields.io/badge/instructions-AGENTS.md-37496b"></a>
-</p>
+## Run
 
-<!-- Replace the logo pair, alt text, tagline and badges above with your project branding. -->
+With Node.js 22 or newer, run `npm run build` and open `dist/index.html` in a modern browser. The standalone file has no runtime dependencies. Keep it at the same path, since local file storage is browser and path dependent. If storage is unavailable or damaged, the app displays a warning and keeps changes in memory.
 
-## Overview
-
-Bozza gives a new project a shared instruction file and the coding skills from
-[Tutti](https://github.com/QuinntyneBrown/tutti). Replace this paragraph with
-your project name, who it helps and what they can accomplish with it.
-
-## Table of contents
-
-- [Features](#features)
-- [Getting started](#getting-started)
-- [Usage](#usage)
-- [Repository layout](#repository-layout)
-- [Documentation](#documentation)
-- [Contributing](#contributing)
-- [Security](#security)
-- [License](#license)
-
-## Features
-
-- **[Primary feature]** — Describe the main task a user can complete.
-- **[Second feature]** — Explain what makes that task easier.
-
-## Getting started
-
-### Prerequisites
-
-[List the tools, versions and accounts needed to run the project.]
-
-### Install and test
+## Test
 
 ```sh
-git clone <repository-url>
-cd <project-directory>
-# Add the installation and test commands here.
+npm ci
+npx playwright install chromium
+npm test
 ```
 
-## Usage
-
-[Show one complete example, including the result a new user should expect.]
-
-## Repository layout
-
-| Path | Purpose |
-| --- | --- |
-| [AGENTS.md](AGENTS.md) | Add project instructions here. |
-| [CLAUDE.md](CLAUDE.md) and [GEMINI.md](GEMINI.md) | Import the shared instructions. |
-| [.agents/skills/](.agents/skills/) | Agent skills and supporting files |
-| [.claude/skills/](.claude/skills/) | Claude Code skills and supporting files |
-| [docs/assets/](docs/assets/) | Light and dark README logos |
-
-## Documentation
-
-[Link to the project guides, requirements and design decisions.]
-
-## Contributing
-
-[Describe how to propose a change and which checks to run before submitting it.]
-
-## Security
-
-[Provide a private channel for reporting vulnerabilities.]
-
-## License
-
-The included skills come from [Tutti](https://github.com/QuinntyneBrown/tutti/tree/e83b92fd05e8845a076bf3abd3ac275365aa8529)
-under the [MIT License](LICENSE).
-
-[Specify the license for your project.]
+The suite rebuilds the file and runs Node model tests and Chromium journeys at phone and desktop widths. See [the demo issue](docs/issues/001-demo.md) for the verification record.
